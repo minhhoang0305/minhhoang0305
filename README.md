@@ -22,8 +22,8 @@
 ## 🎓 Education  
 
 <p>
-  <img src="https://img.shields.io/badge/VAA-2E2E2E?style=for-the-badge&labelColor=444444&color=444444&logoColor=white">
-  <img src="https://img.shields.io/badge/INFORMATION%20TECHNOLOGY-0078D7?style=for-the-badge&logoColor=white">
+  <img src="https://img.shields.io/badge/VAA-2E2E2E?style=for-the-badge&labelColor=444444&color=444444&logoColor=white&center=true">
+  <img src="https://img.shields.io/badge/INFORMATION%20TECHNOLOGY-0078D7?style=for-the-badge&logoColor=white&center=true">
 </p>
 📆 2023 — Expected 2027  
 📚 Web Developer
