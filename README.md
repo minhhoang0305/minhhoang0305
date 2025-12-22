@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Minh Hoang 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=800&color=F7A41D&center=true&width=500&lines=Welcome+to+my+GitHub!;I+am+Software+Engineer+Student;Love+Backend+Development" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=800&color=F7A41D&center=true&width=500&lines=Welcome+to+my+GitHub!;I+am+Software+Engineer+Student;Backend+Development" />
 </p>
 
 ---
@@ -9,9 +9,12 @@
 ## 📞 Contact
 
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white"></a>
-  <a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+  <a href="[https://github.com/your-github](https://github.com/minhhoang0305)">
+    <img src="https://img.shields.io/badge/GitHub-Visit-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="[https://facebook.com/your-facebook](https://www.facebook.com/hoang.phamminh.505)">
+    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white">
+  </a>
 </p>
 
 ---
