@@ -21,7 +21,10 @@
 
 ## 🎓 Education  
 
-**VAA — Information Technology**  
+<p>
+  <img src="https://img.shields.io/badge/VAA-2E2E2E?style=for-the-badge&labelColor=444444&color=444444&logoColor=white">
+  <img src="https://img.shields.io/badge/INFORMATION%20TECHNOLOGY-0078D7?style=for-the-badge&logoColor=white">
+</p>
 📆 2023 — Expected 2027  
 📚 Web Developer
 
@@ -39,3 +42,8 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Development Tools  
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
