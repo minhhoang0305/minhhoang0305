@@ -1,7 +1,7 @@
  <h1 align="center">Hi there, I'm Minh Hoang 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=800&color=F7A41D&center=true&width=500&lines=Welcome+to+my+GitHub!;Backend+Developer;Python+%7C+C%23+%7C+.NET;Building+Scalable+Backend+Systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=800&color=F7A41D&center=true&width=500&lines=Welcome+to+my+GitHub!;I+am+Web+Developer+Student;Backend+Development" />
 </p>
 
 ---
