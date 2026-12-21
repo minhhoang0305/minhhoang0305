@@ -1,7 +1,7 @@
-<h1 align="center">Hi there, I'm Minh Hoang 👋</h1>
+# Hi there, I'm Minh Hoang 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=800&color=F7A41D&center=true&width=500&lines=Welcome+to+my+GitHub!;I+am+Web+Developer+Student;Backend+Development" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=800&color=F7A41D&center=true&width=500&lines=Welcome+to+my+GitHub!;Backend+Developer;Python+%7C+C%23+%7C+.NET;Building+Scalable+Backend+Systems" />
 </p>
 
 ---
@@ -10,59 +10,89 @@
 
 <p align="center">
   <a href="https://minhhoang0305.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-0A0A1A?style=for-the-badge&logo=vercel&logoColor=white">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0A0A1A?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://github.com/minhhoang0305">
-    <img src="https://img.shields.io/badge/GitHub-Visit-181717?style=for-the-badge&logo=github&logoColor=white">
+    <img src="https://img.shields.io/badge/GitHub-Visit-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.facebook.com/hoang.phamminh.505">
-    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white">
+    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
   </a>
 </p>
-
-
-
-
-## 🎓 Education  
-
-<p align="center">
-  <img src="https://img.shields.io/badge/VAA-2E2E2E?style=for-the-badge&labelColor=444444&color=444444&logoColor=white">
-  <img src="https://img.shields.io/badge/INFORMATION%20TECHNOLOGY-0078D7?style=for-the-badge&logoColor=white">
-</p>
-
-<p align="center">
-  📆 2023 — Expected 2027  
-</p>
-
-<p align="center">
-  📚 Web Developer
-</p>
-
 
 ---
 
-## 🧰 Skills & Technologies  
+## 🎓 Education
 
-### Programming Languages  
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/VAA-2E2E2E?style=for-the-badge&labelColor=444444&color=444444&logoColor=white" />
+  <img src="https://img.shields.io/badge/INFORMATION%20TECHNOLOGY-0078D7?style=for-the-badge&logoColor=white" />
 </p>
 
-### Backend Frameworks  
 <p align="center">
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white">
+  📆 2023 — 2027
 </p>
 
-### Databases & Storage  
 <p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
+  📚 Information Technology
 </p>
 
-### Development Tools  
+---
+
+## 🧰 Skills & Technologies
+
+### Programming Languages
+
 <p align="center">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
 </p>
 
+### Backend Frameworks
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+</p>
+
+### Databases & Storage
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+</p>
+
+### Message Broker
+
+<p align="center">
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" />
+</p>
+
+### Development Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=minhhoang0305&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=minhhoang0305&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=minhhoang0305&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <i>Thanks for visiting my GitHub profile! Have a great day! 🚀</i>
+</p>
